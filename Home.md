@@ -21,7 +21,7 @@ Inoltre, vorrei installare un idromassagio sul primo piano.
 # Obiettivi del progetto
 
 
--Open-Space(cucina+salotto) con i vari mobili e armadietti utili.
+- Open-Space(cucina+salotto) con i vari mobili e armadietti utili.
 - 1 bagno con lavatrice e asciugatrice.
 - Stanza idromassaggio in cui sarà presente anche la zona sauna.
 - Stanza relax.
