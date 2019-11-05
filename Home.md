@@ -20,28 +20,27 @@ Inoltre, vorrei installare un idromassagio sul primo piano.
 
 # Obiettivi del progetto
 
-* Piano di sotto:
+
 -Open-Space(cucina+salotto) con i vari mobili e armadietti utili.
 - 1 bagno con lavatrice e asciugatrice.
 - Stanza idromassaggio in cui sarà presente anche la zona sauna.
 - Stanza relax.
-* Piano di sopra:
 - 2 camere da letto con vari mobili, scaffali e scrivanie.
 - 1 bagno con doccia e vasca da bagno.
 - 1 cabina armadio
 - 1 camera per gli ospiti
-Il tutto è stato realizzato in circa 8 mesi.
+- il tutto è stato realizzato in circa 8 mesi.
 
 
 
 # Attori Principali e loro ruolo (STAKEHOLDERs)
 
-Committente: Me stesso
-Project Manager: Me stesso
-Architetto: Studio "Officine Architetti"
-Azienda edile: ristrutturazione S.r.l.
-Permessi: comune e condominio
-Disturbati: condomini
+1. Committente: Me stesso
+2. Project Manager: Me stesso
+3. Architetto: Studio "Officine Architetti"
+4. Azienda edile: ristrutturazione S.r.l.
+5. Permessi: comune e condominio
+6. Disturbati: condomini
 
 
 
