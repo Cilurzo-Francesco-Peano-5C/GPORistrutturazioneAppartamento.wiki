@@ -49,11 +49,11 @@ Inoltre, vorrei installare un idromassagio sul primo piano.
 
 Per iniziare il progetto, ci sono varie cose da procurare e rispettare come:
 
-Planimetria dell'appartamento;
-Permessi dovuti alla ristrutturazione;
-Autorizzazione da parte della banca del prestito richiesto;
-Acconto iniziale all'azienda edile e all'architetto;
-Alloggio momentaneo;
+* Planimetria dell'appartamento;
+* Permessi dovuti alla ristrutturazione;
+* Autorizzazione da parte della banca del prestito richiesto;
+* Acconto iniziale all'azienda edile e all'architetto;
+* Alloggio momentaneo;
 
 
 
