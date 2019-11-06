@@ -56,7 +56,7 @@ Per iniziare il progetto, ci sono varie cose da procurare e rispettare come:
 * Alloggio momentaneo;
 
 
-
+![](https://github.com/Cilurzo-Francesco-Peano-5C/GPORistrutturazioneAppartamento/blob/master/Cattura.PNG)
 
 
 
