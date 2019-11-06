@@ -59,7 +59,7 @@ Inoltre, vorrei installare un idromassagio sul primo piano.
 
 
 # Piano Logico Temporale
-
+![](https://github.com/Cilurzo-Francesco-Peano-5C/GPORistrutturazioneAppartamento/blob/master/Software%20Development.png)
 
 # Piano dei costi
 
