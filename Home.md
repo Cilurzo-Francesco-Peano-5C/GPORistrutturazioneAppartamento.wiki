@@ -35,16 +35,26 @@ Inoltre, vorrei installare un idromassagio sul primo piano.
 
 # Attori Principali e loro ruolo (STAKEHOLDERs)
 
-1. Cilurzo Francesco: committente
-2. Cilurzo Francesco: project Manager
-3. Mino Raiola: architetto
-4. Azienda edile: ristrutturazione S.r.l.
-5. Finanze : banca
-6. Comune e condominio:permessi
-7. Disturbati: condomini
+* Cliente - Cilurzo Francesco;
+* Project Manager - Cilurzo Francesco;
+* Architetto - Mino Raiola;
+* Azienda Edile - Ristrutturazione S.r.l.;
+* Comune della Città - Napoli;
+* Permessi per la ristrutturazione - Comune di Napoli;
+* Finanziatori - Francesco Cilurzo, Banca;
+* Persone coinvolte indirettamente - Condomini;
 
 
 # Ambito di progetto
+
+Per iniziare il progetto, ci sono varie cose da procurare e rispettare come:
+
+Planimetria dell'appartamento;
+Permessi dovuti alla ristrutturazione;
+Autorizzazione da parte della banca del prestito richiesto;
+Acconto iniziale all'azienda edile e all'architetto;
+Alloggio momentaneo;
+
 
 
 
@@ -56,6 +66,7 @@ Inoltre, vorrei installare un idromassagio sul primo piano.
 1. potrebbe esserci qualche problema con l'architetto, l'azienda edile, il comune o il condominio.
 2. essendo poche volte a casa, dovrei fare attenzione a qualsiasi cosa, sarebbe meglio pagare qualcuno che badi alla casa.
 3. il lavoro finale potrebbe non darmi soddisfazioni e magari l'appartamento potrebbe non piacermi.
+4. difficoltà nel trovare lo stile di mobili richiesti, con conseguente aumento di prezzo;
 
 
 # Piano Logico Temporale
@@ -64,10 +75,27 @@ Inoltre, vorrei installare un idromassagio sul primo piano.
 # Piano dei costi
 
 Ho deciso di eseguire molte attività, come descritto prima quindi sono riuscito a fare una stima dei costi di tutto il necessario creando così un budget.
-Inoltre ho deciso di creare un sotto budget per eventuali imprevisti che ci potrebbero essere durante i lavori,
+Inoltre ho deciso di creare un sotto budget per eventuali imprevisti che ci potrebbero essere durante i lavori.
 
 
 # Avanzamento Lavori
+
+**MILE STONE**:
+1. Concessione del prestito
+2. Planimetria acquisita
+3. Concessione dei permessi
+4. Inizio dei lavori
+5. Arredamenti consegnati
+6. Modifica alla struttura della casa completata
+7. Pittura dei muri completata
+8. Impianto domotico installato
+9. Completamento rimodernazione della cucina
+10. Bagno personale e camera ospiti arredati e completati
+11. Sala relax arredata e completata
+12. Termine lavori
+13. Confrontare i risultati attesi
+14. Fine progetto
+
 
 
 
