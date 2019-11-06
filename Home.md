@@ -63,6 +63,9 @@ Inoltre, vorrei installare un idromassagio sul primo piano.
 
 # Piano dei costi
 
+Ho deciso di eseguire molte attività, come descritto prima quindi sono riuscito a fare una stima dei costi di tutto il necessario creando così un budget.
+Inoltre ho deciso di creare un sotto budget per eventuali imprevisti che ci potrebbero essere durante i lavori,
+
 
 # Avanzamento Lavori
 
