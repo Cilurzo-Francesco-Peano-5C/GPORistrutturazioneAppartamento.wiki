@@ -35,12 +35,31 @@ Inoltre, vorrei installare un idromassagio sul primo piano.
 
 # Attori Principali e loro ruolo (STAKEHOLDERs)
 
-1. Committente: Me stesso
-2. Project Manager: Me stesso
-3. Architetto: Studio "Officine Architetti"
+1. Cilurzo Francesco: committente
+2. Cilurzo Francesco: project Manager
+3. Mino Raiola: architetto
 4. Azienda edile: ristrutturazione S.r.l.
-5. Permessi: comune e condominio
-6. Disturbati: condomini
+5. Finanze : banca
+6. Comune e condominio:permessi
+7. Disturbati: condomini
+
+
+# Ambito di progetto
+
+
+
+
+
+
+# Analisi dei rischi
+
+1. potrebbe esserci qualche problema con l'architetto, l'azienda edile, il comune o il condominio.
+2. essendo poche volte a casa, dovrei fare attenzione a qualsiasi cosa, sarebbe meglio pagare qualcuno che badi alla casa.
+3. il lavoro finale potrebbe non darmi soddisfazioni e magari l'appartamento potrebbe non piacermi.
+
+
+
+
 
 
 
