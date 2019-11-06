@@ -58,6 +58,15 @@ Inoltre, vorrei installare un idromassagio sul primo piano.
 3. il lavoro finale potrebbe non darmi soddisfazioni e magari l'appartamento potrebbe non piacermi.
 
 
+# Piano Logico Temporale
+
+
+# Piano dei costi
+
+
+# Avanzamento Lavori
+
+
 
 
 
